@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "surface-container-lowest": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "on-tertiary-fixed-variant": "#3e4755",
+                            "surface-variant": "#e1e3e4",
+                            "tertiary": "#555f6d",
+                            "error-container": "#ffdad6",
+                            "on-tertiary-container": "#4c5664",
+                            "surface-container-low": "#f3f4f5",
+                            "surface-dim": "#d9dadb",
+                            "tertiary-fixed-dim": "#bdc7d8",
+                            "surface": "#f8f9fa",
+                            "primary-fixed": "#ffdf9e",
+                            "surface-container-high": "#e7e8e9",
+                            "background": "#f8f9fa",
+                            "on-background": "#191c1d",
+                            "inverse-surface": "#2e3132",
+                            "on-primary-container": "#6d5100",
+                            "primary-container": "#ffc107",
+                            "inverse-on-surface": "#f0f1f2",
+                            "inverse-primary": "#fabd00",
+                            "tertiary-container": "#c1cbdc",
+                            "outline-variant": "#d4c5ab",
+                            "surface-container": "#edeeef",
+                            "on-primary": "#ffffff",
+                            "error": "#ba1a1a",
+                            "on-primary-fixed": "#261a00",
+                            "on-tertiary-fixed": "#121c28",
+                            "secondary": "#5f5e5e",
+                            "surface-bright": "#f8f9fa",
+                            "on-tertiary": "#ffffff",
+                            "surface-container-highest": "#e1e3e4",
+                            "on-secondary-fixed-variant": "#474746",
+                            "tertiary-fixed": "#d9e3f4",
+                            "on-primary-fixed-variant": "#5b4300",
+                            "secondary-container": "#e2dfde",
+                            "primary": "#ffc817",
+                            "primary-fixed-dim": "#fabd00",
+                            "outline": "#827660",
+                            "on-secondary": "#ffffff",
+                            "surface-tint": "#ffc817",
+                            "on-secondary-container": "#636262",
+                            "secondary-fixed": "#e5e2e1",
+                            "on-secondary-fixed": "#1c1b1b",
+                            "on-error": "#ffffff",
+                            "on-surface-variant": "#4f4632",
+                            "on-surface": "#191c1d",
+                            "secondary-fixed-dim": "#c8c6c5"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "0.75rem",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "margin-mobile": "16px",
+                            "container-max": "1280px",
+                            "stack-xs": "4px",
+                            "stack-md": "16px",
+                            "stack-sm": "8px",
+                            "stack-xl": "64px",
+                            "gutter": "24px",
+                            "stack-lg": "32px"
+                        },
+                        "fontFamily": {
+                            "headline-md": ["Geist"],
+                            "display-lg-mobile": ["Geist"],
+                            "mono-code": ["geist"],
+                            "body-lg": ["Inter"],
+                            "body-md": ["Inter"],
+                            "display-lg": ["Geist"],
+                            "label-sm": ["Geist"]
+                        },
+                        "fontSize": {
+                            "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                            "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+                            "mono-code": ["14px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                            "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                            "body-md": ["15px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                            "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                            "label-sm": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500" }]
+                        }
+                    },
+                },
+            }
+        } catch (_e) { }</script>
+    <meta charset="utf-8">
+</head>
+
+<body class="flex min-h-screen">
+    <!-- SideNavBar (Authority Source: JSON) -->
+    <aside
+        class="w-60 h-screen fixed left-0 top-0 bg-surface-container-low dark:bg-surface-container-lowest shadow-md flex flex-col py-stack-md z-50">
+        <div class="px-6 mb-8">
+            <h1 class="font-headline-md text-headline-md text-primary font-black">WAARO Affiliate</h1>
+            <p class="font-label-sm text-label-sm text-on-surface-variant opacity-70">Partner Program</p>
+        </div>
+        <nav class="flex-1 space-y-1">
+            <!-- Active state: Referred Users -->
+            <a href="../affiliate_dashboard_waaro/code.html"
+                class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors hover:translate-x-1 duration-200">
+                <span class="material-symbols-outlined" data-original-icon="dashboard">dashboard</span>
+                <span class="font-label-sm text-label-sm">Overview</span>
+            </a>
+            <a href="#"
+                class="bg-primary-container text-dark font-semibold rounded-lg mx-2 my-1 px-4 py-3 flex items-center gap-3 shadow-sm">
+                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">group</span>
+                <span class="font-label-sm text-label-sm">Referred Users</span>
+            </a>
+            <a href="../commission_tracking_waaro_affiliate/code.html"
+                class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors hover:translate-x-1 duration-200">
+                <span class="material-symbols-outlined" data-original-icon="payments">payments</span>
+                <span class="font-label-sm text-label-sm">Commissions</span>
+            </a>
+            <a href="../wallet_payouts_waaro_affiliate/code.html"
+                class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors hover:translate-x-1 duration-200">
+                <span class="material-symbols-outlined">account_balance_wallet</span>
+                <span class="font-label-sm text-label-sm">Wallet</span>
+            </a>
+            <a href="#"
+                class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors hover:translate-x-1 duration-200">
+                <span class="material-symbols-outlined">campaign</span>
+                <span class="font-label-sm text-label-sm">Marketing Materials</span>
+            </a>
+            <a href="#"
+                class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors hover:translate-x-1 duration-200">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="font-label-sm text-label-sm">Settings</span>
+            </a>
+        </nav>
+        <div class="px-4 mt-auto space-y-4">
+            <div class="bg-primary/5 rounded-xl p-4 border border-primary/10">
+                <p class="font-label-sm text-label-sm text-primary font-bold mb-2">Upgrade Plan</p>
+                <p class="text-[11px] text-on-surface-variant mb-3">Get higher commission rates and premium assets.</p>
+                <button
+                    class="w-full py-2 px-4 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm hover:opacity-90 transition-opacity">Upgrade</button>
+            </div>
+            <div class="border-t border-outline-variant/30 pt-4">
+                <a href="#"
+                    class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-2 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+                    <span class="material-symbols-outlined">contact_support</span>
+                    <span class="font-label-sm text-label-sm">Support</span>
+                </a>
+                <a href="#"
+                    class="text-error hover:bg-error/5 mx-2 my-1 px-4 py-2 flex items-center gap-3 rounded-lg transition-colors">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span class="font-label-sm text-label-sm">Logout</span>
+                </a>
+            </div>
+        </div>
+    </aside>
+    <!-- Main Content Area -->
+    <main class="flex-1 ml-60 min-h-screen flex flex-col">
+        <!-- TopNavBar (Authority Source: JSON) -->
+        <header
+            class="w-full sticky top-0 bg-surface-container-lowest/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm z-40">
+            <div class="flex justify-between items-center h-16 px-gutter max-w-container-max mx-auto">
+                <div class="flex items-center gap-6 flex-1">
+                    <div class="relative w-full max-w-md">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+                        <input type="text" placeholder="Search referred users, businesses..."
+                            class="w-full pl-10 pr-4 py-2 bg-surface-container-low border-none rounded-lg font-body-md text-body-md focus:ring-2 focus:ring-primary/20 focus:bg-surface-container-lowest transition-all">
+                    </div>
+                    <nav class="hidden md:flex items-center gap-6">
+                        <a href="#"
+                            class="font-body-md text-body-md text-secondary hover:text-on-surface transition-colors">Help</a>
+                        <a href="#"
+                            class="font-body-md text-body-md text-secondary hover:text-on-surface transition-colors">Docs</a>
+                    </nav>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button
+                        class="px-4 py-2 bg-primary text-on-primary rounded-lg font-label-sm text-label-sm font-bold shadow-sm active:scale-95 duration-200">Withdraw</button>
+                    <div class="flex items-center gap-1">
+                        <button
+                            class="p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-all active:scale-95">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <button
+                            class="p-2 text-on-surface-variant hover:bg-surface-container-low rounded-full transition-all active:scale-95">
+                            <span class="material-symbols-outlined">settings</span>
+                        </button>
+                    </div>
+                    <div
+                        class="h-8 w-8 rounded-full bg-surface-variant overflow-hidden border border-outline-variant/50">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A professional studio headshot of a smiling business executive, wearing a clean charcoal grey suit, set against a soft blurred office background with warm lighting, capturing a premium and trustworthy corporate aesthetic."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhh1-7_zd358uT-FbOsSerN-VF_CbFUBTHwxYEbxsfcNN7z23h0f3wINv99LoCyZ4hBh-ubDyuZ6Pz2lSKUsmbIZt68CjZEX6vagZ74MJdHfWy5Mb2tjTQLLji11CfN6Y0tP1yqCtZHT2dLoOSFW3SC2HDMili8p3mUm2fam2kWGdul4M-AGku8HAkX074Al9-C7YoMKvXceJV8_hZEfKaV5ED4_ZJki3RBTPP7EfNRf_7e1ipEUyp">
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Content Canvas -->
+        <div class="p-stack-lg max-w-container-max w-full mx-auto space-y-stack-lg">
+            <!-- Page Header -->
+            <div class="flex justify-between items-end">
+                <div>
+                    <h2 class="font-headline-md text-headline-md text-on-surface">Referred Users</h2>
+                    <p class="font-body-md text-body-md text-secondary mt-1">Manage and monitor the performance of your
+                        referral network.</p>
+                </div>
+                <div class="flex gap-3">
+                    <button
+                        class="flex items-center gap-2 px-4 py-2 border border-outline-variant bg-white text-on-surface rounded-lg font-label-sm text-label-sm hover:bg-surface-container-low transition-all">
+                        <span class="material-symbols-outlined text-[20px]">file_download</span>
+                        Export CSV
+                    </button>
+                    <button
+                        class="flex items-center gap-2 px-4 py-2 border border-outline-variant bg-white text-on-surface rounded-lg font-label-sm text-label-sm hover:bg-surface-container-low transition-all">
+                        <span class="material-symbols-outlined text-[20px]">table_view</span>
+                        Export Excel
+                    </button>
+                </div>
+            </div>
+            <!-- Advanced Filters -->
+            <div class="premium-card p-6 rounded-xl flex flex-wrap gap-4 items-center">
+                <div class="flex flex-col gap-1.5 min-w-[200px]">
+                    <label class="font-label-sm text-label-sm text-secondary">Date Range</label>
+                    <div class="relative">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">calendar_today</span>
+                        <select
+                            class="w-full pl-10 pr-4 py-2 bg-white border border-outline-variant rounded-lg font-body-md text-body-md focus:ring-2 focus:ring-primary/20 appearance-none">
+                            <option>Last 30 Days</option>
+                            <option>Last 90 Days</option>
+                            <option>This Year</option>
+                            <option>Custom Range</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="flex flex-col gap-1.5 min-w-[160px]">
+                    <label class="font-label-sm text-label-sm text-secondary">Verification Status</label>
+                    <select
+                        class="w-full px-4 py-2 bg-white border border-outline-variant rounded-lg font-body-md text-body-md focus:ring-2 focus:ring-primary/20 appearance-none">
+                        <option>All Statuses</option>
+                        <option>Verified</option>
+                        <option>Unverified</option>
+                    </select>
+                </div>
+                <div class="flex flex-col gap-1.5 min-w-[160px]">
+                    <label class="font-label-sm text-label-sm text-secondary">Plan Type</label>
+                    <select
+                        class="w-full px-4 py-2 bg-white border border-outline-variant rounded-lg font-body-md text-body-md focus:ring-2 focus:ring-primary/20 appearance-none">
+                        <option>All Plans</option>
+                        <option>Free Tier</option>
+                        <option>Business Pro</option>
+                        <option>Enterprise</option>
+                    </select>
+                </div>
+                <div class="flex flex-col gap-1.5 min-w-[160px]">
+                    <label class="font-label-sm text-label-sm text-secondary">Payment</label>
+                    <select
+                        class="w-full px-4 py-2 bg-white border border-outline-variant rounded-lg font-body-md text-body-md focus:ring-2 focus:ring-primary/20 appearance-none">
+                        <option>Any</option>
+                        <option>Paid</option>
+                        <option>Unpaid</option>
+                        <option>Overdue</option>
+                    </select>
+                </div>
+                <div class="mt-auto">
+                    <button
+                        class="px-6 py-2 bg-surface-container-highest text-on-surface rounded-lg font-label-sm text-label-sm hover:bg-surface-variant transition-all font-semibold">
+                        Apply Filters
+                    </button>
+                </div>
+                <div class="mt-auto ml-auto">
+                    <button class="text-primary font-label-sm text-label-sm hover:underline">Clear all</button>
+                </div>
+            </div>
+            <!-- Data Table Section -->
+            <div class="premium-card rounded-xl overflow-hidden">
+                <div class="overflow-x-auto custom-scrollbar">
+                    <table class="w-full text-left border-collapse min-w-[1400px]">
+                        <thead>
+                            <tr class="bg-surface-container-low/50 border-b border-outline-variant/30">
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    User</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    Business</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    Contact</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    Registration</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    Verification</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    Plan</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    Payments</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider text-right">
+                                    Lifetime Sp.</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider text-right">
+                                    Commission</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">
+                                    Status</th>
+                                <th
+                                    class="px-6 py-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider sticky right-0 bg-surface-container-low/50 shadow-[-4px_0_12px_rgba(0,0,0,0.02)]">
+                                    Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-outline-variant/20">
+                            <!-- Row 1 -->
+                            <tr class="hover:bg-surface-container-lowest transition-colors group">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <img class="w-10 h-10 rounded-full border border-outline-variant/30 object-cover"
+                                            data-alt="A portrait of a young professional woman with glasses, smiling confidently, dressed in a minimal beige sweater. The lighting is warm and natural, suggesting an upscale workspace or creative studio. High-end modern photography style."
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDopJHSOsKhxCPMj4dDwr6fsI0XJ4JzNIubkpxARgscN09m1rzSIhg7qHgLvx3UnUNUuv8ULPm5KpDxOorsizL_V4gqWqIBpfftpIb1p6Me_hMmjksVB9rjy2287cWV2sBIID9g0OhjV-hBpRo36MP2I_cx20u-bPOeR94OMIFmlsCafEGFu50N8tmkgdRvkslsXdhJP-kXAPjJU2CRN2B_ab95sO0IW1rhU4ZJjn4hRw4Ja8OMEtpR">
+                                        <div>
+                                            <p class="font-body-md text-body-md font-semibold text-on-surface">Elena
+                                                Rodriguez</p>
+                                            <p class="text-[12px] text-secondary">UID: #90210</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md">Nexus Creative Ltd.</td>
+                                <td class="px-6 py-4">
+                                    <p class="font-body-md text-body-md">+1 (555) 012-3456</p>
+                                    <p class="text-[12px] text-secondary">elena@nexus.com</p>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md">Oct 24, 2023</td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-label-sm text-[11px] font-bold">
+                                        <span class="material-symbols-outlined text-[14px]"
+                                            style="font-variation-settings: 'FILL' 1;">verified</span>
+                                        VERIFIED
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="px-2 py-1 rounded bg-secondary-container text-on-secondary-container font-label-sm text-[11px]">BUSINESS
+                                        PRO</span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-600 border border-emerald-100 text-[11px] font-bold">PAID</span>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md text-right font-semibold">$12,450.00</td>
+                                <td class="px-6 py-4 font-body-md text-body-md text-right text-primary font-bold">
+                                    $1,245.00</td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-600 font-label-sm text-[12px] font-bold">Approved</span>
+                                </td>
+                                <td
+                                    class="px-6 py-4 sticky right-0 bg-white group-hover:bg-surface-container-lowest shadow-[-4px_0_12px_rgba(0,0,0,0.02)]">
+                                    <button class="p-2 hover:bg-surface-container-low rounded-lg transition-all">
+                                        <span class="material-symbols-outlined text-secondary">more_vert</span>
+                                    </button>
+                                </td>
+                            </tr>
+                            <!-- Row 2 -->
+                            <tr class="hover:bg-surface-container-lowest transition-colors group">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <img class="w-10 h-10 rounded-full border border-outline-variant/30 object-cover"
+                                            data-alt="Close up portrait of a middle-aged man with short salt and pepper hair and a neat beard, wearing a high-quality navy blue linen shirt. Bright, clean background with soft cinematic lighting, professional corporate aesthetic."
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAFgOQuEpk84-6EeVSZq38w2UJzOlKG2Yt3yEHOyH1O7V5c7PFonGCLKkX2_REQ1AvzyNKjxNoUjAtlP81KJZrjllaGwQeybwK5HuNav08PyjE3_goH5pZo13kY-wPS6NA-mkaKlrO_AV6JEypLpHIMTpStFyhQNuewfQo4NLV54cnG7KcT1FvnE8L8n4BF6leofp15J42EiRrVx4Y0UCdIFyoCDAVgAcEHM91x9FkCWUiFV86lvqO">
+                                        <div>
+                                            <p class="font-body-md text-body-md font-semibold text-on-surface">Marcus
+                                                Thorne</p>
+                                            <p class="text-[12px] text-secondary">UID: #88312</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md">Thorne Logistics</td>
+                                <td class="px-6 py-4">
+                                    <p class="font-body-md text-body-md">+1 (555) 998-1234</p>
+                                    <p class="text-[12px] text-secondary">m.thorne@logi.co</p>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md">Nov 02, 2023</td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-700 font-label-sm text-[11px] font-bold">
+                                        <span class="material-symbols-outlined text-[14px]">pending</span>
+                                        PENDING
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="px-2 py-1 rounded bg-tertiary-container text-on-tertiary-container font-label-sm text-[11px]">ENTERPRISE</span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 text-amber-600 border border-amber-100 text-[11px] font-bold">PENDING</span>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md text-right font-semibold">$0.00</td>
+                                <td class="px-6 py-4 font-body-md text-body-md text-right text-primary font-bold">$0.00
+                                </td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center px-3 py-1 rounded-full bg-amber-500/10 text-amber-600 font-label-sm text-[12px] font-bold">Pending</span>
+                                </td>
+                                <td
+                                    class="px-6 py-4 sticky right-0 bg-white group-hover:bg-surface-container-lowest shadow-[-4px_0_12px_rgba(0,0,0,0.02)]">
+                                    <button class="p-2 hover:bg-surface-container-low rounded-lg transition-all">
+                                        <span class="material-symbols-outlined text-secondary">more_vert</span>
+                                    </button>
+                                </td>
+                            </tr>
+                            <!-- Row 3 -->
+                            <tr class="hover:bg-surface-container-lowest transition-colors group">
+                                <td class="px-6 py-4">
+                                    <div class="flex items-center gap-3">
+                                        <img class="w-10 h-10 rounded-full border border-outline-variant/30 object-cover"
+                                            data-alt="A diverse young male professional with curly dark hair and a friendly expression, wearing a stylish dark green polo shirt. Modern corporate headshot with clean minimalist lighting and a high-key bright background."
+                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDYglhtd0tVAYaKXazelo9NRj3_4hxAqn0XhoiAysgMauEW5ho1Y4cUO6N5cOc0BxVxBXR-XG_HiwJEFdhxEP1rTm7ANtmKBRi5GU_wWY15-Y8fyvBPoPyyol1WwEqWMiZu72vXK6Ak7RZa4v3kk8Vzp2dm9XP9M96QWtWsyye_Sm77HJNVBEAUbS2y_UHIGX_FTjfRMMuIr0UKN1dVXkb7W3RnpgzDkbczNmUQcx8p1DCp1g1mHr5">
+                                        <div>
+                                            <p class="font-body-md text-body-md font-semibold text-on-surface">Julian
+                                                Chen</p>
+                                            <p class="text-[12px] text-secondary">UID: #77401</p>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md">Cloud Architect Partners</td>
+                                <td class="px-6 py-4">
+                                    <p class="font-body-md text-body-md">+1 (555) 443-1122</p>
+                                    <p class="text-[12px] text-secondary">j.chen@cloudarch.io</p>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md">Sep 15, 2023</td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-700 font-label-sm text-[11px] font-bold">
+                                        <span class="material-symbols-outlined text-[14px]"
+                                            style="font-variation-settings: 'FILL' 1;">verified</span>
+                                        VERIFIED
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="px-2 py-1 rounded bg-surface-variant text-on-surface-variant font-label-sm text-[11px]">FREE
+                                        TIER</span>
+                                </td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-600 border border-red-100 text-[11px] font-bold">OVERDUE</span>
+                                </td>
+                                <td class="px-6 py-4 font-body-md text-body-md text-right font-semibold">$5,200.00</td>
+                                <td class="px-6 py-4 font-body-md text-body-md text-right text-primary font-bold">
+                                    $520.00</td>
+                                <td class="px-6 py-4">
+                                    <span
+                                        class="inline-flex items-center px-3 py-1 rounded-full bg-red-500/10 text-red-600 font-label-sm text-[12px] font-bold">Rejected</span>
+                                </td>
+                                <td
+                                    class="px-6 py-4 sticky right-0 bg-white group-hover:bg-surface-container-lowest shadow-[-4px_0_12px_rgba(0,0,0,0.02)]">
+                                    <button class="p-2 hover:bg-surface-container-low rounded-lg transition-all">
+                                        <span class="material-symbols-outlined text-secondary">more_vert</span>
+                                    </button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <!-- Pagination -->
+                <div
+                    class="px-6 py-4 bg-surface-container-low/30 border-t border-outline-variant/30 flex items-center justify-between">
+                    <p class="font-label-sm text-label-sm text-secondary">Showing <span
+                            class="font-bold text-on-surface">1-3</span> of <span
+                            class="font-bold text-on-surface">128</span> users</p>
+                    <div class="flex items-center gap-2">
+                        <button
+                            class="p-2 rounded-lg border border-outline-variant hover:bg-surface-container-low disabled:opacity-30"
+                            disabled="">
+                            <span class="material-symbols-outlined">chevron_left</span>
+                        </button>
+                        <div class="flex items-center gap-1">
+                            <button
+                                class="w-9 h-9 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-sm">1</button>
+                            <button
+                                class="w-9 h-9 rounded-lg hover:bg-surface-container-low font-label-sm text-label-sm transition-all">2</button>
+                            <button
+                                class="w-9 h-9 rounded-lg hover:bg-surface-container-low font-label-sm text-label-sm transition-all">3</button>
+                            <span class="px-2">...</span>
+                            <button
+                                class="w-9 h-9 rounded-lg hover:bg-surface-container-low font-label-sm text-label-sm transition-all">42</button>
+                        </div>
+                        <button
+                            class="p-2 rounded-lg border border-outline-variant hover:bg-surface-container-low transition-all">
+                            <span class="material-symbols-outlined">chevron_right</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Footer (Authority Source: JSON) -->
+            <footer class="w-full py-stack-lg border-t border-outline-variant/20 bg-surface dark:bg-surface-dim">
+                <div
+                    class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-6">
+                    <div class="flex flex-col md:items-start items-center gap-2">
+                        <h2 class="font-headline-md text-headline-md font-bold text-on-surface">WAARO</h2>
+                        <p class="font-label-sm text-label-sm text-secondary opacity-80">© 2024 WAARO Affiliate. All
+                            rights reserved.</p>
+                    </div>
+                    <div class="flex gap-8">
+                        <a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors"
+                            href="#">Privacy Policy</a>
+                        <a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors"
+                            href="#">Terms of Service</a>
+                        <a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors"
+                            href="#">Contact</a>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </main>
+    <script>
+        // Simple micro-interactions
+        document.querySelectorAll('button, a').forEach(el => {
+            el.addEventListener('mousedown', () => {
+                el.style.transform = 'scale(0.98)';
+            });
+            el.addEventListener('mouseup', () => {
+                el.style.transform = 'scale(1)';
+            });
+            el.addEventListener('mouseleave', () => {
+                el.style.transform = 'scale(1)';
+            });
+        });
+
+        // Search highlight effect
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('ring-2', 'ring-primary/20');
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('ring-2', 'ring-primary/20');
+        });
+    </script>
+</body>
+
+</html>

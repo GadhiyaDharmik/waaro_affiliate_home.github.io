@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>WAARO Affiliate - Partner Registration Wizard</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Geist:wght@400;500;600;700;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&amp;family=Inter:wght@100..900&amp;display=swap"
+        rel="stylesheet">
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        .step-active {
+            box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.15);
+        }
+    </style>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "outline-variant": "#d4c5ab",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "on-tertiary-container": "#4c5664",
+                        "on-primary-fixed-variant": "#5b4300",
+                        "error": "#ba1a1a",
+                        "tertiary-container": "#c1cbdc",
+                        "tertiary-fixed-dim": "#bdc7d8",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "surface-dim": "#d9dadb",
+                        "on-surface-variant": "#4f4632",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "on-primary-container": "#6d5100",
+                        "secondary-fixed": "#e5e2e1",
+                        "secondary-container": "#e2dfde",
+                        "primary-container": "#ffc107",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "primary-fixed": "#ffdf9e",
+                        "on-tertiary-fixed": "#121c28",
+                        "surface-container-highest": "#e1e3e4",
+                        "on-primary-fixed": "#261a00",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container-lowest": "#ffffff",
+                        "tertiary-fixed": "#d9e3f4",
+                        "surface-tint": "#ffc817",
+                        "primary-fixed-dim": "#fabd00",
+                        "outline": "#827660",
+                        "surface": "#f8f9fa",
+                        "error-container": "#ffdad6",
+                        "on-surface": "#191c1d",
+                        "background": "#f8f9fa",
+                        "inverse-primary": "#fabd00",
+                        "surface-bright": "#f8f9fa",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-low": "#f3f4f5",
+                        "inverse-surface": "#2e3132",
+                        "tertiary": "#555f6d",
+                        "primary": "#ffc817",
+                        "on-tertiary-fixed-variant": "#3e4755",
+                        "on-secondary-container": "#636262",
+                        "on-background": "#191c1d",
+                        "surface-container": "#edeeef",
+                        "secondary": "#5f5e5e"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "stack-md": "16px",
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-xs": "4px",
+                        "stack-xl": "64px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Geist"],
+                        "mono-code": ["geist"],
+                        "display-lg-mobile": ["Geist"],
+                        "display-lg": ["Geist"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-sm": ["Geist"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "mono-code": ["14px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                        "body-md": ["15px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "label-sm": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-background text-on-surface font-body-md min-h-screen flex flex-col">
+    <!-- TopNavBar (Suppressed as per task: Transactional Wizard Flow prefers focus) -->
+    <header
+        class="w-full sticky top-0 z-50 bg-surface-container-lowest/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm">
+        <div class="flex justify-between items-center h-16 px-gutter max-w-container-max mx-auto">
+            <a href="../waaro_affiliate_home/code.html" class="flex items-center"><img src="../logo.svg" alt="WAARO"
+                    class="h-7 w-auto"></a>
+            <div class="flex items-center gap-stack-md">
+                <span class="text-secondary font-label-sm uppercase tracking-widest">Registration Portal</span>
+                <div class="h-8 w-[1px] bg-outline-variant/30"></div>
+                <button class="text-secondary hover:text-on-surface transition-colors font-label-sm">Help</button>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow flex items-center justify-center py-stack-xl px-gutter relative overflow-hidden">
+        <!-- Abstract Background Element -->
+        <div
+            class="absolute -top-[20%] -right-[10%] w-[600px] h-[600px] rounded-full bg-primary-fixed/20 blur-[120px] pointer-events-none">
+        </div>
+        <div
+            class="absolute -bottom-[20%] -left-[10%] w-[500px] h-[500px] rounded-full bg-tertiary-fixed/30 blur-[100px] pointer-events-none">
+        </div>
+        <div class="max-w-container-max w-full grid grid-cols-1 lg:grid-cols-12 gap-stack-xl items-start">
+            <!-- Left Side: Progress Indicator -->
+            <!-- Right Side: Main Content Form -->
+            <div class="lg:col-span-12 max-w-4xl mx-auto w-full">
+                <div
+                    class="bg-surface-container-lowest p-stack-lg rounded-xl border border-outline-variant/20 shadow-lg relative overflow-hidden">
+                    <div class="mb-stack-xl px-4">
+                        <div class="relative flex items-center justify-between max-w-3xl mx-auto">
+                            <!-- Progress Lines Background -->
+                            <div class="absolute top-5 left-0 w-full h-[2px] bg-surface-container-high -z-10"></div>
+                            <!-- Active Progress Line (Step 1 to 3) -->
+                            <div class="absolute top-5 left-0 w-2/3 h-[2px] bg-[#FFC107] -z-10"></div>
+                            <!-- Step 1: Personal Info (Completed) -->
+                            <div class="flex flex-col items-center gap-2">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-[#FFC107] flex items-center justify-center text-[#1c1b1b] font-bold shadow-sm">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">check</span>
+                                </div>
+                                <span class="text-[12px] font-bold text-on-surface">Personal Info</span>
+                            </div>
+                            <!-- Step 2: KYC (Completed) -->
+                            <div class="flex flex-col items-center gap-2">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-[#FFC107] flex items-center justify-center text-[#1c1b1b] font-bold shadow-sm">
+                                    <span class="material-symbols-outlined"
+                                        style="font-variation-settings: 'FILL' 1;">check</span>
+                                </div>
+                                <span class="text-[12px] font-bold text-on-surface">KYC</span>
+                            </div>
+                            <!-- Step 3: Bank Details (Active) -->
+                            <div class="flex flex-col items-center gap-2">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-[#FFC107] flex items-center justify-center text-[#1c1b1b] font-bold shadow-sm ring-4 ring-primary/10">
+                                    3
+                                </div>
+                                <span class="text-[12px] font-bold text-on-surface">Bank Details</span>
+                            </div>
+                            <!-- Step 4: Approval (Upcoming) -->
+                            <div class="flex flex-col items-center gap-2">
+                                <div
+                                    class="w-10 h-10 rounded-full bg-white border-2 border-outline-variant/30 flex items-center justify-center text-outline font-bold">
+                                    4
+                                </div>
+                                <span class="text-[12px] font-semibold text-outline">Approval</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Form Header -->
+                    <div class="mb-stack-lg">
+                        <h2 class="font-headline-md text-headline-md text-on-surface">Bank Details</h2>
+                        <p class="text-secondary font-body-md mt-stack-xs">Provide your banking information for
+                            commission payouts.</p>
+                    </div>
+                    <form class="space-y-stack-md">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+                            <!-- Account Holder Name -->
+                            <div class="space-y-stack-xs">
+                                <label class="font-label-sm text-on-surface-variant block">Account Holder Name</label>
+                                <input
+                                    class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-white focus:ring-4 focus:ring-primary-container/15 focus:border-primary-container outline-none transition-all"
+                                    placeholder="As per bank records" type="text">
+                            </div>
+                            <!-- Bank Name -->
+                            <div class="space-y-stack-xs">
+                                <label class="font-label-sm text-on-surface-variant block">Bank Name</label>
+                                <input
+                                    class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-white focus:ring-4 focus:ring-primary-container/15 focus:border-primary-container outline-none transition-all"
+                                    placeholder="e.g. HDFC Bank" type="text">
+                            </div>
+                            <!-- Account Number -->
+                            <div class="space-y-stack-xs">
+                                <label class="font-label-sm text-on-surface-variant block">Account Number</label>
+                                <input
+                                    class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-white focus:ring-4 focus:ring-primary-container/15 focus:border-primary-container outline-none transition-all [appearance:textfield] [&amp;::-webkit-outer-spin-button]:appearance-none [&amp;::-webkit-inner-spin-button]:appearance-none"
+                                    placeholder="Enter your account number" type="number">
+                            </div>
+                            <!-- IFSC Code -->
+                            <div class="space-y-stack-xs">
+                                <label class="font-label-sm text-on-surface-variant block">IFSC Code</label>
+                                <input
+                                    class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-white focus:ring-4 focus:ring-primary-container/15 focus:border-primary-container outline-none transition-all"
+                                    placeholder="e.g. HDFC0001234" type="text">
+                            </div>
+                        </div>
+                        <!-- UPI ID -->
+                        <div class="space-y-stack-xs">
+                            <label class="font-label-sm text-on-surface-variant block">UPI ID (Optional)</label>
+                            <input
+                                class="w-full px-4 py-3 rounded-lg border border-outline-variant bg-white focus:ring-4 focus:ring-primary-container/15 focus:border-primary-container outline-none transition-all"
+                                placeholder="username@upi" type="text">
+                        </div>
+                        <!-- Upload Area -->
+                        <div class="space-y-stack-xs">
+                            <label class="font-label-sm text-on-surface-variant block">Cancelled Cheque Upload</label>
+                            <div
+                                class="border-2 border-dashed border-outline-variant/50 rounded-xl p-stack-lg flex flex-col items-center justify-center bg-surface-container-low/30 hover:bg-surface-container-low transition-colors cursor-pointer group">
+                                <div
+                                    class="w-12 h-12 rounded-full bg-surface-container-high flex items-center justify-center mb-stack-md group-hover:scale-110 transition-transform duration-300">
+                                    <span class="material-symbols-outlined text-primary">upload_file</span>
+                                </div>
+                                <p class="font-label-sm text-on-surface font-semibold">Click to upload or drag and drop
+                                </p>
+                                <p class="text-[11px] text-secondary mt-1">PDF, PNG, or JPG (max. 5MB)</p>
+                                <input class="hidden" id="fileUpload" type="file">
+                            </div>
+                        </div>
+                        <!-- CTA Actions -->
+                        <div class="pt-stack-lg flex items-center justify-between gap-stack-md">
+                            <a href="../kyc_verification_updated_stepper_waaro_affiliate/code.html"
+                                class="px-6 py-3 rounded-lg border border-outline text-on-surface font-label-sm hover:bg-surface-container-low transition-all active:scale-95 duration-200 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+                                Back
+                            </a>
+                            <a href="../registration_successful_final_stepper_alignment_waaro_affiliate/code.html"
+                                class="px-8 py-3 rounded-lg bg-primary-container text-on-primary-fixed font-bold font-label-sm hover:shadow-lg hover:shadow-primary-container/20 transition-all active:scale-95 duration-200 flex items-center gap-2 border-t border-white/20">
+                                SAVE &amp; CONTINUE
+                                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                            </a>
+                        </div>
+                    </form>
+                    <!-- Trust Badge -->
+                    <div
+                        class="mt-stack-xl p-4 bg-surface-container-low rounded-lg flex items-center gap-stack-md border border-outline-variant/10">
+                        <span class="material-symbols-outlined text-primary text-[32px]"
+                            style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                        <div class="text-on-surface-variant text-[12px] leading-relaxed">
+                            <p class="font-bold">Encrypted &amp; Secure</p>
+                            <p>Your banking details are encrypted and stored securely according to PCI-DSS standards. We
+                                only use this information for commission payouts.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="w-full py-stack-lg border-t border-outline-variant/20 bg-surface">
+        <div
+            class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-stack-md">
+            <p class="font-label-sm text-secondary text-center md:text-left">© 2024 WAARO Affiliate. All rights
+                reserved.</p>
+            <div class="flex gap-stack-lg">
+                <a class="text-secondary hover:text-primary font-label-sm transition-colors" href="#">Privacy Policy</a>
+                <a class="text-secondary hover:text-primary font-label-sm transition-colors" href="#">Terms of
+                    Service</a>
+                <a class="text-secondary hover:text-primary font-label-sm transition-colors" href="#">Contact</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Micro-interaction for file upload area
+        const dropZone = document.querySelector('.border-dashed');
+        const fileInput = document.getElementById('fileUpload');
+
+        dropZone.addEventListener('click', () => fileInput.click());
+
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('bg-primary-container/5', 'border-primary');
+        });
+
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('bg-primary-container/5', 'border-primary');
+        });
+
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('bg-primary-container/5', 'border-primary');
+            if (e.dataTransfer.files.length) {
+                alert('File "' + e.dataTransfer.files[0].name + '" selected.');
+            }
+        });
+
+        fileInput.addEventListener('change', () => {
+            if (fileInput.files.length) {
+                alert('File "' + fileInput.files[0].name + '" selected.');
+            }
+        });
+    </script>
+</body>
+
+</html>

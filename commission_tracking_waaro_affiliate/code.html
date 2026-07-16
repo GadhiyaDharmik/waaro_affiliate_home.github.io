@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600;700;800;900&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">try {
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "surface-container-lowest": "#ffffff",
+              "on-error-container": "#93000a",
+              "on-tertiary-fixed-variant": "#3e4755",
+              "surface-variant": "#e1e3e4",
+              "tertiary": "#555f6d",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#4c5664",
+              "surface-container-low": "#f3f4f5",
+              "surface-dim": "#d9dadb",
+              "tertiary-fixed-dim": "#bdc7d8",
+              "surface": "#f8f9fa",
+              "primary-fixed": "#ffdf9e",
+              "surface-container-high": "#e7e8e9",
+              "background": "#f8f9fa",
+              "on-background": "#191c1d",
+              "inverse-surface": "#2e3132",
+              "on-primary-container": "#6d5100",
+              "primary-container": "#ffc107",
+              "inverse-on-surface": "#f0f1f2",
+              "inverse-primary": "#fabd00",
+              "tertiary-container": "#c1cbdc",
+              "outline-variant": "#d4c5ab",
+              "surface-container": "#edeeef",
+              "on-primary": "#ffffff",
+              "error": "#ba1a1a",
+              "on-primary-fixed": "#261a00",
+              "on-tertiary-fixed": "#121c28",
+              "secondary": "#5f5e5e",
+              "surface-bright": "#f8f9fa",
+              "on-tertiary": "#ffffff",
+              "surface-container-highest": "#e1e3e4",
+              "on-secondary-fixed-variant": "#474746",
+              "tertiary-fixed": "#d9e3f4",
+              "on-primary-fixed-variant": "#5b4300",
+              "secondary-container": "#e2dfde",
+              "primary": "#ffc817",
+              "primary-fixed-dim": "#fabd00",
+              "outline": "#827660",
+              "on-secondary": "#ffffff",
+              "surface-tint": "#ffc817",
+              "on-secondary-container": "#636262",
+              "secondary-fixed": "#e5e2e1",
+              "on-secondary-fixed": "#1c1b1b",
+              "on-error": "#ffffff",
+              "on-surface-variant": "#4f4632",
+              "on-surface": "#191c1d",
+              "secondary-fixed-dim": "#c8c6c5"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "margin-mobile": "16px",
+              "container-max": "1280px",
+              "stack-xs": "4px",
+              "stack-md": "16px",
+              "stack-sm": "8px",
+              "stack-xl": "64px",
+              "gutter": "24px",
+              "stack-lg": "32px"
+            },
+            "fontFamily": {
+              "headline-md": ["Geist"],
+              "display-lg-mobile": ["Geist"],
+              "mono-code": ["Geist"],
+              "body-lg": ["Inter"],
+              "body-md": ["Inter"],
+              "display-lg": ["Geist"],
+              "label-sm": ["Geist"]
+            },
+            "fontSize": {
+              "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+              "display-lg-mobile": ["36px", { "lineHeight": "1.2", "letterSpacing": "-0.03em", "fontWeight": "700" }],
+              "mono-code": ["14px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+              "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+              "body-md": ["15px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+              "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+              "label-sm": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500" }]
+            }
+          },
+        },
+      }
+    } catch (_e) { }</script>
+  <meta charset="utf-8">
+</head>
+
+<body class="bg-background text-on-background">
+  <!-- SideNavBar -->
+  <aside class="w-60 h-screen fixed left-0 top-0 bg-surface-container-low flex flex-col py-stack-md shadow-md z-50">
+    <div class="px-6 mb-stack-lg">
+      <h1 class="font-headline-md text-headline-md text-primary font-black">WAARO Affiliate</h1>
+      <p class="font-label-sm text-label-sm text-secondary">Partner Program</p>
+    </div>
+    <nav class="flex-grow">
+      <!-- Navigation Items Mapping from JSON -->
+      <a href="../affiliate_dashboard_waaro/code.html"
+        class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+        <span class="material-symbols-outlined" data-original-icon="dashboard">dashboard</span>
+        <span class="font-label-sm text-label-sm">Overview</span>
+      </a>
+      <a href="../referred_users_waaro_affiliate/code.html"
+        class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+        <span class="material-symbols-outlined">group</span>
+        <span class="font-label-sm text-label-sm">Referred Users</span>
+      </a>
+      <a href="#"
+        class="bg-primary-container text-dark font-semibold rounded-lg mx-2 my-1 px-4 py-3 flex items-center gap-3 shadow-sm">
+        <span class="material-symbols-outlined" data-original-icon="payments">payments</span>
+        <span class="font-label-sm text-label-sm">Commissions</span>
+      </a>
+      <a href="../wallet_payouts_waaro_affiliate/code.html"
+        class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+        <span class="material-symbols-outlined"
+          data-original-icon="account_balance_wallet">account_balance_wallet</span>
+        <span class="font-label-sm text-label-sm">Wallet</span>
+      </a>
+      <a href="#"
+        class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+        <span class="material-symbols-outlined">campaign</span>
+        <span class="font-label-sm text-label-sm">Marketing Materials</span>
+      </a>
+      <a href="#"
+        class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+        <span class="material-symbols-outlined">settings</span>
+        <span class="font-label-sm text-label-sm">Settings</span>
+      </a>
+    </nav>
+    <div class="px-2 mt-auto border-t border-outline-variant/20 pt-4">
+      <a href="#"
+        class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+        <span class="material-symbols-outlined">contact_support</span>
+        <span class="font-label-sm text-label-sm">Support</span>
+      </a>
+      <a href="#"
+        class="text-on-surface-variant hover:text-on-surface mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg hover:bg-surface-variant/50 transition-colors">
+        <span class="material-symbols-outlined">logout</span>
+        <span class="font-label-sm text-label-sm">Logout</span>
+      </a>
+    </div>
+  </aside>
+  <!-- Main Content Area -->
+  <main class="ml-60 min-h-screen">
+    <!-- TopNavBar -->
+    <header
+      class="w-full sticky top-0 bg-surface-container-lowest/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-sm z-40">
+      <div class="flex justify-between items-center h-16 px-gutter max-w-container-max mx-auto">
+        <div class="flex items-center gap-8">
+          <div class="relative w-64">
+            <span
+              class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary scale-90">search</span>
+            <input type="text" placeholder="Search invoices..."
+              class="w-full pl-10 pr-4 py-2 bg-surface-container border border-outline-variant/50 rounded-lg text-body-md focus:ring-2 focus:ring-primary-container focus:border-primary transition-all">
+          </div>
+          <nav class="hidden md:flex gap-6">
+            <a href="#"
+              class="text-secondary hover:text-on-surface transition-colors font-label-sm text-label-sm">Help</a>
+            <a href="#"
+              class="text-secondary hover:text-on-surface transition-colors font-label-sm text-label-sm">Docs</a>
+          </nav>
+        </div>
+        <div class="flex items-center gap-4">
+          <button
+            class="bg-primary-container text-on-primary-fixed px-6 py-2 rounded-lg font-label-sm text-label-sm font-semibold active:scale-95 duration-200 shadow-sm border border-white/20">
+            Withdraw
+          </button>
+          <div class="flex gap-2">
+            <button class="p-2 rounded-lg text-secondary hover:bg-surface-container-low transition-all">
+              <span class="material-symbols-outlined">notifications</span>
+            </button>
+            <button class="p-2 rounded-lg text-secondary hover:bg-surface-container-low transition-all">
+              <span class="material-symbols-outlined">settings</span>
+            </button>
+          </div>
+          <div
+            class="w-8 h-8 rounded-full bg-surface-container-highest border border-outline-variant/50 overflow-hidden">
+            <img class="w-full h-full object-cover"
+              data-alt="Professional headshot of a diverse male affiliate manager wearing a smart casual blazer, smiling warmly in a bright, modern office setting with soft-focus plants in the background. High-key lighting emphasizing a premium, trustworthy SaaS aesthetic."
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDflyK1xWwCZE4V0sJvnTgLjTrMIa8KeAk-pYoUqenbDULwe7_ma6BmqCfPN-XZpYMXWXOUoDGgyb1prDYKnPtC0DdDwxU0FVuqvF1ONebDDrWbnZs5pmc4lVfVEmrcQvxZ9wBbTFfVyBpYv4Bx009Mj58ylpBs8Rzm7Nwf5wVyA9DrodDooH8YG-dP2e-ipfNQ-c0Kg36YuRvFK1_oerKKhdAhpBnX1do9f-QSqwpizhCOo9jcGeeJ">
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="p-gutter max-w-container-max mx-auto">
+      <!-- Breadcrumbs / Page Header -->
+      <div class="mb-stack-lg">
+        <h2 class="font-headline-md text-headline-md text-on-surface">Commission Dashboard</h2>
+        <p class="font-body-md text-body-md text-secondary">Monitor your earnings and track referral settlements.</p>
+      </div>
+      <!-- Top Section: Stats & Graph -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter mb-stack-xl">
+        <!-- Earnings Overview Cards -->
+        <div class="lg:col-span-4 flex flex-col gap-gutter">
+          <!-- Available Balance -->
+          <div class="premium-card bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between">
+            <div>
+              <p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Available Balance</p>
+              <h3 class="font-display-lg text-[32px] text-on-surface font-bold mt-1">$4,285.50</h3>
+              <div class="mt-2 flex items-center text-green-600 gap-1 font-label-sm text-label-sm">
+                <span class="material-symbols-outlined scale-75">trending_up</span>
+                <span>+12.5% vs last month</span>
+              </div>
+            </div>
+            <div class="w-12 h-12 bg-primary-container/20 rounded-lg flex items-center justify-center text-primary">
+              <span class="material-symbols-outlined"
+                style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+            </div>
+          </div>
+          <!-- Pending Commission -->
+          <div class="premium-card bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between">
+            <div>
+              <p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Pending Commission</p>
+              <h3 class="font-display-lg text-[32px] text-on-surface font-bold mt-1">$842.20</h3>
+              <p class="mt-2 font-label-sm text-label-sm text-secondary">Processing in 48h</p>
+            </div>
+            <div
+              class="w-12 h-12 bg-surface-container-high/50 rounded-lg flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined">schedule</span>
+            </div>
+          </div>
+          <!-- Total Earnings -->
+          <div class="premium-card bg-surface-container-lowest p-6 rounded-xl flex items-center justify-between">
+            <div>
+              <p class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Total Earnings</p>
+              <h3 class="font-display-lg text-[32px] text-on-surface font-bold mt-1">$52,910.00</h3>
+            </div>
+            <div
+              class="w-12 h-12 bg-secondary-container/30 rounded-lg flex items-center justify-center text-on-secondary-container">
+              <span class="material-symbols-outlined">payments</span>
+            </div>
+          </div>
+        </div>
+        <!-- Monthly Commission Line Graph -->
+        <div class="lg:col-span-8 premium-card bg-surface-container-lowest rounded-xl p-6 overflow-hidden relative">
+          <div class="flex justify-between items-center mb-8">
+            <div>
+              <h4 class="font-headline-md text-headline-md text-on-surface">Monthly Growth</h4>
+              <p class="font-body-md text-body-md text-secondary">Performance over the last 6 months</p>
+            </div>
+            <div class="flex gap-2">
+              <button
+                class="px-3 py-1 bg-surface-container text-on-surface-variant font-label-sm text-label-sm rounded-lg hover:bg-surface-variant transition-colors border border-outline-variant/30">Day</button>
+              <button
+                class="px-3 py-1 bg-primary-container text-dark font-label-sm text-label-sm rounded-lg font-bold border border-primary/20">Month</button>
+            </div>
+          </div>
+          <!-- Graph Placeholder (Visualized with SVG) -->
+          <div class="w-full h-48 relative">
+            <svg class="w-full h-full" preserveAspectRatio="none" viewBox="0 0 400 100">
+              <defs>
+                <linearGradient id="line-grad" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#FFC107" stop-opacity="0.3"></stop>
+                  <stop offset="100%" stop-color="#FFC107" stop-opacity="0"></stop>
+                </linearGradient>
+              </defs>
+              <!-- Path for background fill -->
+              <path d="M0,80 Q50,60 100,70 T200,40 T300,50 T400,20 L400,100 L0,100 Z" fill="url(#line-grad)"></path>
+              <!-- Main Line -->
+              <path d="M0,80 Q50,60 100,70 T200,40 T300,50 T400,20" fill="none" stroke="#FFC107" stroke-linecap="round"
+                stroke-width="3"></path>
+              <!-- Data Points -->
+              <circle cx="100" cy="70" fill="#FFC107" r="4" stroke="white" stroke-width="2"></circle>
+              <circle cx="200" cy="40" fill="#FFC107" r="4" stroke="white" stroke-width="2"></circle>
+              <circle cx="300" cy="50" fill="#FFC107" r="4" stroke="white" stroke-width="2"></circle>
+              <circle cx="400" cy="20" fill="#FFC107" r="4" stroke="white" stroke-width="2"></circle>
+            </svg>
+            <!-- Grid Lines -->
+            <div class="absolute inset-0 grid grid-cols-5 pointer-events-none opacity-20">
+              <div class="border-r border-dashed border-secondary"></div>
+              <div class="border-r border-dashed border-secondary"></div>
+              <div class="border-r border-dashed border-secondary"></div>
+              <div class="border-r border-dashed border-secondary"></div>
+            </div>
+          </div>
+          <div class="flex justify-between mt-4 px-2">
+            <span class="font-label-sm text-label-sm text-secondary">Jan</span>
+            <span class="font-label-sm text-label-sm text-secondary">Feb</span>
+            <span class="font-label-sm text-label-sm text-secondary">Mar</span>
+            <span class="font-label-sm text-label-sm text-secondary">Apr</span>
+            <span class="font-label-sm text-label-sm text-secondary">May</span>
+            <span class="font-label-sm text-label-sm text-secondary">Jun</span>
+          </div>
+        </div>
+      </div>
+      <!-- -->
+      <div
+        class="bg-surface-container-lowest border border-outline-variant/30 rounded-t-xl p-4 flex flex-wrap gap-4 items-center justify-between">
+        <div class="flex flex-wrap gap-3 items-center">
+          <div class="relative">
+            <span
+              class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary scale-75">filter_list</span>
+            <select
+              class="pl-9 pr-8 py-1.5 bg-surface-container-low border border-outline-variant/30 rounded-lg text-label-sm font-label-sm appearance-none focus:ring-primary focus:border-primary">
+              <option>All Statuses</option>
+              <option>Paid</option>
+              <option>Pending</option>
+              <option>Cancelled</option>
+              <option>Refunded</option>
+            </select>
+          </div>
+          <div class="relative">
+            <span
+              class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary scale-75">calendar_month</span>
+            <input
+              class="pl-9 pr-4 py-1.5 bg-surface-container-low border border-outline-variant/30 rounded-lg text-label-sm font-label-sm focus:ring-primary focus:border-primary w-48"
+              type="text" value="Oct 1 - Oct 31, 2024">
+          </div>
+        </div>
+        <button
+          class="flex items-center gap-2 text-primary font-label-sm text-label-sm font-bold px-4 py-2 hover:bg-primary-container/10 rounded-lg transition-all">
+          <span class="material-symbols-outlined scale-90">download</span>
+          Export CSV
+        </button>
+      </div>
+      <!-- Financial Table -->
+      <div class="bg-surface-container-lowest border-x border-b border-outline-variant/30 rounded-b-xl overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-surface-container-low/50">
+              <th class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20">
+                Invoice #</th>
+              <th class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20">
+                User</th>
+              <th
+                class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20 text-right">
+                Payment</th>
+              <th
+                class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20 text-center">
+                Comm. %</th>
+              <th
+                class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20 text-right">
+                Comm. Amount</th>
+              <th class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20">
+                Trans. Date</th>
+              <th class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20">
+                Settlement</th>
+              <th
+                class="px-gutter py-4 font-label-sm text-label-sm text-secondary border-b border-outline-variant/20 text-center">
+                Status</th>
+            </tr>
+          </thead>
+          <tbody class="text-body-md">
+            <!-- Row 1: Paid -->
+            <tr class="group hover:bg-surface-container-low transition-colors cursor-pointer">
+              <td class="px-gutter py-4 border-b border-outline-variant/10 font-mono-code text-primary font-semibold">
+                #INV-9402</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 flex items-center gap-3">
+                <div
+                  class="w-8 h-8 rounded-full bg-secondary-container/50 flex items-center justify-center font-bold text-on-secondary-container text-xs">
+                  JD</div>
+                <span>Jane Doe</span>
+              </td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right">$4,500.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-center text-secondary">2%</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right font-semibold text-on-surface">
+                $90.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">Oct 24, 2024</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">Oct 25, 2024</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10">
+                <div class="mx-auto flex justify-center">
+                  <span
+                    class="px-3 py-1 bg-green-100 text-green-700 rounded-full font-label-sm text-[11px] font-bold uppercase tracking-wider">Paid</span>
+                </div>
+              </td>
+            </tr>
+            <!-- Row 2: Pending -->
+            <tr class="group hover:bg-surface-container-low transition-colors cursor-pointer">
+              <td class="px-gutter py-4 border-b border-outline-variant/10 font-mono-code text-primary font-semibold">
+                #INV-9381</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 flex items-center gap-3">
+                <div
+                  class="w-8 h-8 rounded-full bg-tertiary-container/50 flex items-center justify-center font-bold text-on-tertiary-container text-xs">
+                  AS</div>
+                <span>Alex Smith</span>
+              </td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right">$12,000.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-center text-secondary">2%</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right font-semibold text-on-surface">
+                $240.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">Oct 26, 2024</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary italic">Scheduled Oct 30</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10">
+                <div class="mx-auto flex justify-center">
+                  <span
+                    class="px-3 py-1 bg-amber-100 text-amber-700 rounded-full font-label-sm text-[11px] font-bold uppercase tracking-wider">Pending</span>
+                </div>
+              </td>
+            </tr>
+            <!-- Row 3: Refunded -->
+            <tr class="group hover:bg-surface-container-low transition-colors cursor-pointer">
+              <td class="px-gutter py-4 border-b border-outline-variant/10 font-mono-code text-primary font-semibold">
+                #INV-9274</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 flex items-center gap-3">
+                <div
+                  class="w-8 h-8 rounded-full bg-outline-variant/30 flex items-center justify-center font-bold text-secondary text-xs">
+                  RB</div>
+                <span>Robert Brown</span>
+              </td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right text-error">$3,200.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-center text-secondary">2%</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right font-semibold text-secondary">
+                $64.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">Oct 15, 2024</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">---</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10">
+                <div class="mx-auto flex justify-center">
+                  <span
+                    class="px-3 py-1 bg-surface-container-high text-secondary rounded-full font-label-sm text-[11px] font-bold uppercase tracking-wider">Refunded</span>
+                </div>
+              </td>
+            </tr>
+            <!-- Row 4: Cancelled -->
+            <tr class="group hover:bg-surface-container-low transition-colors cursor-pointer">
+              <td class="px-gutter py-4 border-b border-outline-variant/10 font-mono-code text-primary font-semibold">
+                #INV-9152</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 flex items-center gap-3">
+                <div
+                  class="w-8 h-8 rounded-full bg-error-container/50 flex items-center justify-center font-bold text-on-error-container text-xs">
+                  ML</div>
+                <span>Mary Lee</span>
+              </td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right">$950.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-center text-secondary">2%</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right font-semibold text-secondary">
+                $19.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">Oct 10, 2024</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">---</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10">
+                <div class="mx-auto flex justify-center">
+                  <span
+                    class="px-3 py-1 bg-error-container text-on-error-container rounded-full font-label-sm text-[11px] font-bold uppercase tracking-wider">Cancelled</span>
+                </div>
+              </td>
+            </tr>
+            <!-- Row 5: Paid -->
+            <tr class="group hover:bg-surface-container-low transition-colors cursor-pointer">
+              <td class="px-gutter py-4 border-b border-outline-variant/10 font-mono-code text-primary font-semibold">
+                #INV-9111</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 flex items-center gap-3">
+                <div
+                  class="w-8 h-8 rounded-full bg-primary-container/30 flex items-center justify-center font-bold text-primary text-xs">
+                  TW</div>
+                <span>Tom Wright</span>
+              </td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right">$1,250.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-center text-secondary">2%</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-right font-semibold text-on-surface">
+                $25.00</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">Oct 05, 2024</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10 text-secondary">Oct 06, 2024</td>
+              <td class="px-gutter py-4 border-b border-outline-variant/10">
+                <div class="mx-auto flex justify-center">
+                  <span
+                    class="px-3 py-1 bg-green-100 text-green-700 rounded-full font-label-sm text-[11px] font-bold uppercase tracking-wider">Paid</span>
+                </div>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- Table Footer / Pagination -->
+      <div
+        class="bg-surface-container border-x border-b border-outline-variant/30 rounded-b-xl px-gutter py-4 flex justify-between items-center mb-stack-xl">
+        <p class="font-label-sm text-label-sm text-secondary">Showing 5 of 142 transactions</p>
+        <div class="flex gap-2">
+          <button
+            class="p-2 rounded-lg border border-outline-variant/30 hover:bg-surface-container-high disabled:opacity-30"
+            disabled="">
+            <span class="material-symbols-outlined scale-90">chevron_left</span>
+          </button>
+          <button
+            class="px-3 py-1 bg-primary text-on-primary rounded-lg font-label-sm text-label-sm font-bold">1</button>
+          <button class="px-3 py-1 hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm">2</button>
+          <button class="px-3 py-1 hover:bg-surface-container-high rounded-lg font-label-sm text-label-sm">3</button>
+          <button class="p-2 rounded-lg border border-outline-variant/30 hover:bg-surface-container-high">
+            <span class="material-symbols-outlined scale-90" data-original-icon="chevron_">chevron_right</span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <!-- Footer -->
+    <footer class="w-full py-stack-lg border-t border-outline-variant/20 bg-surface">
+      <div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-4">
+        <div class="flex flex-col items-center md:items-start">
+          <h3 class="font-headline-md text-headline-md font-bold text-on-surface">WAARO</h3>
+          <p class="font-label-sm text-label-sm text-secondary opacity-80">© 2024 WAARO Affiliate. All rights reserved.
+          </p>
+        </div>
+        <div class="flex gap-8">
+          <a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Privacy
+            Policy</a>
+          <a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors" href="#">Terms of
+            Service</a>
+          <a class="font-label-sm text-label-sm text-secondary hover:text-primary transition-colors"
+            href="#">Contact</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+  <script>
+    // Simple interaction script for withdraw button
+    document.querySelector('button:contains("Withdraw")')?.addEventListener('click', () => {
+      alert('Withdrawal request initiated. Redirecting to payout portal...');
+    });
+
+    // Add a micro-interaction to the graph line
+    const path = document.querySelector('path[stroke="#FFC107"]');
+    if (path) {
+      path.style.strokeDasharray = '1000';
+      path.style.strokeDashoffset = '1000';
+      path.style.transition = 'stroke-dashoffset 2s ease-out';
+      setTimeout(() => {
+        path.style.strokeDashoffset = '0';
+      }, 500);
+    }
+  </script>
+</body>
+
+</html>

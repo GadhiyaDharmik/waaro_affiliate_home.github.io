@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WAARO Affiliate Dashboard — Site Map</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist:wght@400;500;600;700;900&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ffc817",
+            "primary-container": "#ffc107",
+            "on-primary-container": "#6d5100",
+            "surface": "#f8f9fa",
+            "surface-container-low": "#f3f4f5",
+            "surface-container": "#edeeef",
+            "surface-container-high": "#e7e8e9",
+            "surface-container-lowest": "#ffffff",
+            "outline-variant": "#d4c5ab",
+            "on-surface": "#191c1d",
+            "secondary": "#5f5e5e",
+          },
+          fontFamily: {
+            "headline": ["Geist"],
+            "body": ["Inter"],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+
+    .flow-arrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #ffc107;
+      font-size: 28px;
+      margin: 6px 0;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.12);
+    }
+
+    .card {
+      transition: all 0.25s ease;
+    }
+  </style>
+</head>
+
+<body class="bg-surface min-h-screen px-6 py-12">
+  <div class="max-w-5xl mx-auto">
+    <!-- Header -->
+    <div class="text-center mb-16">
+      <h1 class="text-4xl font-black text-on-surface tracking-tight mb-3" style="font-family: Geist, sans-serif;">WAARO
+        Affiliate</h1>
+      <p class="text-secondary text-lg">Partner Program — Page Map &amp; Navigation</p>
+    </div>
+
+    <!-- Two column layout: Registration Flow + Dashboard -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+
+      <!-- LEFT: Registration Flow -->
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-widest text-secondary mb-6 flex items-center gap-2">
+          <span class="material-symbols-outlined text-sm">how_to_reg</span>
+          Onboarding Flow
+        </h2>
+
+        <!-- Home -->
+        <a href="waaro_affiliate_home/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 mb-2 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-lg bg-primary-container/20 flex items-center justify-center text-primary">
+              <span class="material-symbols-outlined">home</span>
+            </div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Affiliate Home</p>
+              <p class="text-xs text-secondary">Landing page · Become partner CTA</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <div class="flow-arrow"><span class="material-symbols-outlined">arrow_downward</span></div>
+
+        <!-- Step 1 -->
+        <a href="partner_registration_waaro/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 mb-2 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center font-bold text-on-primary-container"
+              style="font-family: Geist, sans-serif;">1</div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Personal Information</p>
+              <p class="text-xs text-secondary">Name, email, address, photo upload</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <div class="flow-arrow"><span class="material-symbols-outlined">arrow_downward</span></div>
+
+        <!-- Step 2 -->
+        <a href="kyc_verification_updated_stepper_waaro_affiliate/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 mb-2 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center font-bold text-on-primary-container"
+              style="font-family: Geist, sans-serif;">2</div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">KYC Verification</p>
+              <p class="text-xs text-secondary">Aadhaar, PAN, selfie upload</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <div class="flow-arrow"><span class="material-symbols-outlined">arrow_downward</span></div>
+
+        <!-- Step 3 -->
+        <a href="bank_details_updated_stepper_waaro_affiliate/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 mb-2 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center font-bold text-on-primary-container"
+              style="font-family: Geist, sans-serif;">3</div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Bank Details</p>
+              <p class="text-xs text-secondary">Account number, IFSC, UPI, cheque</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <div class="flow-arrow"><span class="material-symbols-outlined">arrow_downward</span></div>
+
+        <!-- Step 4 -->
+        <a href="registration_successful_final_stepper_alignment_waaro_affiliate/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div
+              class="w-10 h-10 rounded-lg bg-primary-container flex items-center justify-center text-on-primary-container">
+              <span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1">check_circle</span>
+            </div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Registration Successful
+              </p>
+              <p class="text-xs text-secondary">Affiliate code, referral link, QR code</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- RIGHT: Dashboard Pages -->
+      <div>
+        <h2 class="text-xs font-bold uppercase tracking-widest text-secondary mb-6 flex items-center gap-2">
+          <span class="material-symbols-outlined text-sm">dashboard</span>
+          Affiliate Dashboard
+        </h2>
+
+        <a href="affiliate_dashboard_waaro/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 mb-4 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-lg bg-primary-container/20 flex items-center justify-center text-primary">
+              <span class="material-symbols-outlined">dashboard</span>
+            </div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Overview</p>
+              <p class="text-xs text-secondary">KPIs, referral chart, funnel, wallet summary</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <a href="referred_users_waaro_affiliate/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 mb-4 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined">group</span>
+            </div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Referred Users</p>
+              <p class="text-xs text-secondary">User table, filters, verification status</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <a href="commission_tracking_waaro_affiliate/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 mb-4 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined">payments</span>
+            </div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Commission Tracking</p>
+              <p class="text-xs text-secondary">Invoice table, growth chart, earnings</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <a href="wallet_payouts_waaro_affiliate/code.html"
+          class="card block bg-surface-container-lowest border border-outline-variant rounded-xl p-5 hover:border-primary-container">
+          <div class="flex items-center gap-4">
+            <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+              <span class="material-symbols-outlined">account_balance_wallet</span>
+            </div>
+            <div>
+              <p class="font-semibold text-on-surface" style="font-family: Geist, sans-serif;">Wallet &amp; Payouts</p>
+              <p class="text-xs text-secondary">Balance, withdraw, transaction history</p>
+            </div>
+            <span class="material-symbols-outlined ml-auto text-secondary opacity-40">arrow_forward_ios</span>
+          </div>
+        </a>
+
+        <!-- Quick start CTA -->
+        <div class="mt-10 p-6 bg-on-surface rounded-xl text-center" style="background: #2e3132;">
+          <p class="text-white/60 text-xs mb-3 uppercase tracking-widest">Start here</p>
+          <a href="waaro_affiliate_home/code.html"
+            class="inline-flex items-center gap-2 px-6 py-3 bg-primary-container text-dark font-bold rounded-lg hover:opacity-90 transition-all active:scale-95"
+            style="font-family: Geist, sans-serif;">
+            <span class="material-symbols-outlined">rocket_launch</span>
+            Open Landing Page
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center text-xs text-secondary mt-16 opacity-60">© 2024 WAARO Affiliate. All pages linked with
+      relative paths.</p>
+  </div>
+</body>
+
+</html>

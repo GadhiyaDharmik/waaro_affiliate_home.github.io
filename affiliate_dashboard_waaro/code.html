@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en" class="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Geist:wght@400;500;600;700;900&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+        rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "surface-container-lowest": "#ffffff",
+                            "on-error-container": "#93000a",
+                            "on-tertiary-fixed-variant": "#3e4755",
+                            "surface-variant": "#e1e3e4",
+                            "tertiary": "#555f6d",
+                            "error-container": "#ffdad6",
+                            "on-tertiary-container": "#4c5664",
+                            "surface-container-low": "#f3f4f5",
+                            "surface-dim": "#d9dadb",
+                            "tertiary-fixed-dim": "#bdc7d8",
+                            "surface": "#f8f9fa",
+                            "primary-fixed": "#ffdf9e",
+                            "surface-container-high": "#e7e8e9",
+                            "background": "#f8f9fa",
+                            "on-background": "#191c1d",
+                            "inverse-surface": "#2e3132",
+                            "on-primary-container": "#6d5100",
+                            "primary-container": "#ffc107",
+                            "inverse-on-surface": "#f0f1f2",
+                            "inverse-primary": "#fabd00",
+                            "tertiary-container": "#c1cbdc",
+                            "outline-variant": "#d4c5ab",
+                            "surface-container": "#edeeef",
+                            "on-primary": "#ffffff",
+                            "error": "#ba1a1a",
+                            "on-primary-fixed": "#261a00",
+                            "on-tertiary-fixed": "#121c28",
+                            "secondary": "#5f5e5e",
+                            "surface-bright": "#f8f9fa",
+                            "on-tertiary": "#ffffff",
+                            "surface-container-highest": "#e1e3e4",
+                            "on-secondary-fixed-variant": "#474746",
+                            "tertiary-fixed": "#d9e3f4",
+                            "on-primary-fixed-variant": "#5b4300",
+                            "secondary-container": "#e2dfde",
+                            "primary": "#ffc817",
+                            "primary-fixed-dim": "#fabd00",
+                            "outline": "#827660",
+                            "on-secondary": "#ffffff",
+                            "surface-tint": "#ffc817",
+                            "on-secondary-container": "#636262",
+                            "secondary-fixed": "#e5e2e1",
+                            "on-secondary-fixed": "#1c1b1b",
+                            "on-error": "#ffffff",
+                            "on-surface-variant": "#4f4632",
+                            "on-surface": "#191c1d",
+                            "secondary-fixed-dim": "#c8c6c5"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.25rem",
+                            "lg": "0.5rem",
+                            "xl": "16px",
+                            "full": "9999px"
+                        },
+                        "spacing": {
+                            "margin-mobile": "16px",
+                            "container-max": "1280px",
+                            "stack-xs": "4px",
+                            "stack-md": "16px",
+                            "stack-sm": "8px",
+                            "stack-xl": "64px",
+                            "gutter": "24px",
+                            "stack-lg": "32px"
+                        },
+                        "fontFamily": {
+                            "headline-md": ["Geist"],
+                            "body-lg": ["Inter"],
+                            "body-md": ["Inter"],
+                            "label-sm": ["Geist"]
+                        },
+                        "fontSize": {
+                            "headline-md": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                            "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+                            "body-md": ["15px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                            "label-sm": ["13px", { "lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500" }]
+                        }
+                    },
+                },
+            }
+        } catch (_e) { }</script>
+    <meta charset="utf-8">
+</head>
+
+<body class="font-body-md text-on-surface">
+    <!-- Sidebar -->
+    <aside
+        class="w-60 h-screen fixed left-0 top-0 bg-surface-container-low border-r border-outline-variant/30 flex flex-col py-stack-md z-50">
+        <div class="px-6 mb-stack-lg">
+            <h1 class="font-headline-md text-headline-md text-primary font-black">WAARO Affiliate</h1>
+            <p class="font-label-sm text-label-sm text-secondary">Partner Program</p>
+        </div>
+        <nav class="flex-1 overflow-y-auto px-2">
+            <!-- Active State Navigation -->
+            <a href="../affiliate_dashboard_waaro/code.html"
+                class="bg-primary-container text-dark font-semibold rounded-lg px-4 py-3 flex items-center gap-3 transition-all duration-200">
+                <span class="material-symbols-outlined" data-original-icon="dashboard">dashboard</span>
+                <span class="font-label-sm">Overview</span>
+            </a>
+            <a href="../referred_users_waaro_affiliate/code.html"
+                class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/50 mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg transition-colors duration-200">
+                <span class="material-symbols-outlined">group</span>
+                <span class="font-label-sm">Referred Users</span>
+            </a>
+            <a href="../commission_tracking_waaro_affiliate/code.html"
+                class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/50 mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg transition-colors duration-200">
+                <span class="material-symbols-outlined" data-original-icon="payments">payments</span>
+                <span class="font-label-sm">Commissions</span>
+            </a>
+            <a href="../wallet_payouts_waaro_affiliate/code.html"
+                class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/50 mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg transition-colors duration-200">
+                <span class="material-symbols-outlined"
+                    data-original-icon="account_balance_wallet">account_balance_wallet</span>
+                <span class="font-label-sm">Wallet</span>
+            </a>
+            <a href="#"
+                class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/50 mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg transition-colors duration-200">
+                <span class="material-symbols-outlined" data-original-icon="campaign">campaign</span>
+                <span class="font-label-sm">Marketing Materials</span>
+            </a>
+            <a href="#"
+                class="text-on-surface-variant hover:text-on-surface hover:bg-surface-variant/50 mx-2 my-1 px-4 py-3 flex items-center gap-3 rounded-lg transition-colors duration-200">
+                <span class="material-symbols-outlined">settings</span>
+                <span class="font-label-sm">Settings</span>
+            </a>
+        </nav>
+        <div class="px-4 mt-auto">
+            <button
+                class="w-full bg-surface-container-highest text-on-surface py-stack-sm rounded-lg font-label-sm mb-stack-md hover:bg-outline-variant/30 transition-all active:scale-95">
+                Upgrade Plan
+            </button>
+            <div class="border-t border-outline-variant/30 pt-4 flex flex-col gap-1">
+                <a href="#"
+                    class="text-on-surface-variant hover:text-on-surface flex items-center gap-3 px-4 py-2 font-label-sm rounded-lg transition-colors">
+                    <span class="material-symbols-outlined" data-original-icon="contact_support">contact_support</span>
+                    Support
+                </a>
+                <a href="#"
+                    class="text-on-surface-variant hover:text-on-surface flex items-center gap-3 px-4 py-2 font-label-sm rounded-lg transition-colors">
+                    <span class="material-symbols-outlined">logout</span> Logout
+                </a>
+            </div>
+        </div>
+    </aside>
+    <!-- Main Content -->
+    <main class="ml-60 min-h-screen">
+        <!-- Top Nav -->
+        <header
+            class="sticky top-0 bg-surface-container-lowest/80 backdrop-blur-xl z-40 border-b border-outline-variant/30">
+            <div class="flex justify-between items-center h-16 px-gutter max-w-container-max mx-auto">
+                <div class="flex items-center gap-4 flex-1">
+                    <div class="relative w-full max-w-xs">
+                        <span
+                            class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-secondary scale-75">search</span>
+                        <input type="text" placeholder="Search data..."
+                            class="w-full pl-10 pr-4 py-1.5 bg-surface-container-low border-none rounded-full text-body-md focus:ring-2 focus:ring-primary-container">
+                    </div>
+                    <div class="hidden md:flex gap-6 items-center ml-4">
+                        <a href="#" class="font-body-md text-secondary hover:text-on-surface transition-colors">Help</a>
+                        <a href="#" class="font-body-md text-secondary hover:text-on-surface transition-colors">Docs</a>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <button
+                        class="bg-primary-container text-dark font-semibold px-5 py-2 rounded-lg font-label-sm inner-glow-btn active:scale-95 transition-all">
+                        Withdraw
+                    </button>
+                    <div class="flex items-center gap-2 text-secondary">
+                        <button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+                            <span class="material-symbols-outlined">notifications</span>
+                        </button>
+                        <button class="p-2 hover:bg-surface-container-low rounded-full transition-colors">
+                            <span class="material-symbols-outlined">settings</span>
+                        </button>
+                    </div>
+                    <div class="w-8 h-8 rounded-full overflow-hidden border border-outline-variant">
+                        <img class="w-full h-full object-cover"
+                            data-alt="A professional headshot of a modern software entrepreneur in a bright studio environment, featuring soft, even lighting that emphasizes a clean and high-end aesthetic. The background is a soft, minimalist grey, aligning with a premium light-mode SaaS interface design. The subject exudes confidence and technological proficiency."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXzzkBn_Ejw4DKKmQbEAl4E5LWK3Wd5_OvcLGx6pBIifkLNY9G-ZXSq8IPKhaUNFfj2QJ7IMtsLPBAxhiPYDMTJIxjKAO4g0s9GNAKCA2rS-RS9IAAqDSQfhvFuGnw-2HzjZw3LeIAqEOcKw9qQvHzIErYBkCuWKCvUCVTnzvwRf7aG7bqtWDwFOrzuH8nTyDMMBT9xd66J7EXOJYIUVpERUtPWZ4wA5ilRbrxBfR3_66eQUQ_P6f2">
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Dashboard Content -->
+        <div class="p-gutter max-w-container-max mx-auto animate-in fade-in duration-700">
+            <div class="flex justify-between items-end mb-stack-lg">
+                <div>
+                    <h2 class="font-headline-md text-headline-md font-bold">Dashboard Overview</h2>
+                    <p class="text-secondary font-body-md">Welcome back, track your affiliate growth and earnings.</p>
+                </div>
+                <div class="flex gap-stack-sm bg-surface-container-high p-1 rounded-lg">
+                    <button
+                        class="px-4 py-1.5 rounded-md bg-surface-container-lowest shadow-sm text-label-sm font-semibold">Today</button>
+                    <button
+                        class="px-4 py-1.5 rounded-md text-secondary hover:bg-surface-container-low text-label-sm">Month</button>
+                    <button
+                        class="px-4 py-1.5 rounded-md text-secondary hover:bg-surface-container-low text-label-sm">All
+                        Time</button>
+                </div>
+            </div>
+            <!-- KPI Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter mb-stack-xl">
+                <!-- Card 1 -->
+                <div class="glass-card p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="p-2 bg-primary-container/10 rounded-lg">
+                            <span class="material-symbols-outlined text-primary">touch_app</span>
+                        </div>
+                        <span class="text-green-600 font-label-sm bg-green-50 px-2 py-0.5 rounded-full">+12.4%</span>
+                    </div>
+                    <h3 class="text-secondary font-label-sm uppercase tracking-wider mb-1">Referral Clicks</h3>
+                    <p class="font-headline-md text-3xl font-bold">24,592</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="glass-card p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="p-2 bg-tertiary-container/20 rounded-lg">
+                            <span class="material-symbols-outlined text-tertiary">person_add</span>
+                        </div>
+                        <span class="text-green-600 font-label-sm bg-green-50 px-2 py-0.5 rounded-full">+8.1%</span>
+                    </div>
+                    <h3 class="text-secondary font-label-sm uppercase tracking-wider mb-1">Registered Users</h3>
+                    <p class="font-headline-md text-3xl font-bold">1,284</p>
+                </div>
+                <!-- Card 3-->
+                <div class="glass-card p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="p-2 bg-blue-100 rounded-lg">
+                            <span class="material-symbols-outlined text-blue-600">verified_user</span>
+                        </div>
+                        <span
+                            class="text-secondary font-label-sm bg-surface-container-high px-2 py-0.5 rounded-full">Flat</span>
+                    </div>
+                    <h3 class="text-secondary font-label-sm uppercase tracking-wider mb-1">Verified Users</h3>
+                    <p class="font-headline-md text-3xl font-bold">942</p>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="glass-card p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow border-primary/20 bg-primary/5">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="p-2 bg-primary-container rounded-lg">
+                            <span class="material-symbols-outlined text-on-primary-container"
+                                style="font-variation-settings: 'FILL' 1;">payments</span>
+                        </div>
+                        <span class="text-green-600 font-label-sm bg-green-50 px-2 py-0.5 rounded-full">+18.5%</span>
+                    </div>
+                    <h3 class="text-secondary font-label-sm uppercase tracking-wider mb-1">Paid Users</h3>
+                    <p class="font-headline-md text-3xl font-bold text-primary">312</p>
+                </div>
+            </div>
+            <!-- Financial Summary -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter mb-stack-xl">
+                <div class="lg:col-span-2 glass-card rounded-xl p-0 overflow-hidden shadow-sm">
+                    <div class="p-6 border-b border-outline-variant/20 flex justify-between items-center">
+                        <h3 class="font-headline-md text-xl font-bold">Wallet &amp; Earnings</h3>
+                        <div class="flex gap-2">
+                            <div class="flex flex-col items-end mr-4">
+                                <span class="text-secondary font-label-sm">Conversion Rate</span>
+                                <span class="font-bold text-green-600">4.12%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 divide-x divide-outline-variant/20">
+                        <div class="p-6">
+                            <p class="text-secondary font-label-sm mb-2">Withdrawable</p>
+                            <p class="text-2xl font-bold">₹5,400</p>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-secondary font-label-sm mb-2">Pending</p>
+                            <p class="text-2xl font-bold text-secondary/60">₹1,250</p>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-secondary font-label-sm mb-2">Lifetime</p>
+                            <p class="text-2xl font-bold">₹45,000</p>
+                        </div>
+                        <div class="p-6">
+                            <p class="text-secondary font-label-sm mb-2">Total Withdrawn</p>
+                            <p class="text-2xl font-bold">₹38,350</p>
+                        </div>
+                    </div>
+                    <div class="p-6 bg-surface-container-low/50">
+                        <div class="flex items-center justify-between mb-4">
+                            <h4 class="font-label-sm font-semibold">Today vs Monthly Performance</h4>
+                            <span class="text-secondary text-xs italic">Updated 5 mins ago</span>
+                        </div>
+                        <div class="flex gap-8">
+                            <div class="flex items-center gap-3">
+                                <div class="w-2 h-10 bg-primary-container rounded-full"></div>
+                                <div>
+                                    <p class="text-xs text-secondary">Today Registrations</p>
+                                    <p class="font-bold">42</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-2 h-10 bg-tertiary-container rounded-full"></div>
+                                <div>
+                                    <p class="text-xs text-secondary">Monthly Registrations</p>
+                                    <p class="font-bold">1,105</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Referral Code Card -->
+                <div class="glass-card rounded-xl p-6 shadow-sm border-primary/30 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-headline-md text-xl font-bold mb-4">Referral Code</h3>
+                        <div
+                            class="bg-surface-container-high/50 p-4 rounded-lg border border-dashed border-outline-variant text-center mb-6">
+                            <p class="text-secondary font-label-sm mb-1">Your Unique Code</p>
+                            <p class="font-headline-md text-2xl font-bold tracking-widest text-primary">WAARO-CRP4729
+                            </p>
+                        </div>
+                    </div>
+                    <div class="space-y-3">
+                        <button
+                            class="w-full flex items-center justify-center gap-2 py-3 bg-primary-container text-dark rounded-lg font-semibold hover:shadow-lg transition-all active:scale-95">
+                            <span class="material-symbols-outlined">content_copy</span>
+                            Copy Referral Link
+                        </button>
+                        <button
+                            class="w-full flex items-center justify-center gap-2 py-3 bg-surface-container-highest text-on-surface rounded-lg font-semibold hover:bg-surface-variant transition-all">
+                            <span class="material-symbols-outlined">qr_code_2</span>
+                            Generate QR Code
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Charts and Funnel -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+                <!-- Referral Performance Chart Placeholder -->
+                <div class="lg:col-span-8 glass-card rounded-xl p-6 shadow-sm min-h-[400px] flex flex-col">
+                    <div class="flex justify-between items-center mb-stack-lg">
+                        <h3 class="font-headline-md text-xl font-bold">Referral Performance</h3>
+                        <select
+                            class="bg-surface-container-low border-none rounded-lg text-label-sm focus:ring-primary">
+                            <option>Daily Registrations</option>
+                            <option>Monthly Registrations</option>
+                        </select>
+                    </div>
+                    <div class="flex-1 w-full relative flex items-end gap-2 pb-6">
+                        <!-- Mock Chart Bars -->
+                        <div class="flex-1 bg-primary/10 rounded-t-lg hover:bg-primary/30 transition-all cursor-pointer group relative"
+                            style="height: 40%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                12</div>
+                        </div>
+                        <div class="flex-1 bg-primary/10 rounded-t-lg hover:bg-primary/30 transition-all cursor-pointer group relative"
+                            style="height: 55%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                18</div>
+                        </div>
+                        <div class="flex-1 bg-primary/10 rounded-t-lg hover:bg-primary/30 transition-all cursor-pointer group relative"
+                            style="height: 35%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                10</div>
+                        </div>
+                        <div class="flex-1 bg-primary/20 rounded-t-lg hover:bg-primary/30 transition-all cursor-pointer group relative"
+                            style="height: 70%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                25</div>
+                        </div>
+                        <div class="flex-1 bg-primary/20 rounded-t-lg hover:bg-primary/30 transition-all cursor-pointer group relative"
+                            style="height: 85%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                32</div>
+                        </div>
+                        <div class="flex-1 bg-primary/40 rounded-t-lg hover:bg-primary/30 transition-all cursor-pointer group relative"
+                            style="height: 60%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                22</div>
+                        </div>
+                        <div class="flex-1 bg-primary/10 rounded-t-lg hover:bg-primary/30 transition-all cursor-pointer group relative"
+                            style="height: 45%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                15</div>
+                        </div>
+                        <div class="flex-1 bg-primary-container rounded-t-lg hover:brightness-95 transition-all cursor-pointer group relative"
+                            style="height: 100%;">
+                            <div
+                                class="absolute -top-8 left-1/2 -translate-x-1/2 bg-inverse-surface text-inverse-on-surface text-[10px] px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">
+                                42</div>
+                        </div>
+                    </div>
+                    <div class="flex justify-between px-2 text-xs text-secondary mt-2">
+                        <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span><span
+                            class="font-bold text-primary">Today</span>
+                    </div>
+                </div>
+                <!-- Funnel Visualization -->
+                <div class="lg:col-span-4 glass-card rounded-xl p-6 shadow-sm flex flex-col">
+                    <h3 class="font-headline-md text-xl font-bold mb-stack-lg">Referral Funnel</h3>
+                    <div class="space-y-4 flex-1 flex flex-col justify-center">
+                        <div class="relative">
+                            <div
+                                class="w-full bg-surface-container-high h-12 rounded-lg flex items-center px-4 justify-between border-l-4 border-secondary">
+                                <span class="font-label-sm">Visitors</span>
+                                <span class="font-bold">24,592</span>
+                            </div>
+                        </div>
+                        <div class="relative px-4">
+                            <div
+                                class="w-full bg-surface-container-highest h-12 rounded-lg flex items-center px-4 justify-between border-l-4 border-tertiary">
+                                <span class="font-label-sm">Registered</span>
+                                <span class="font-bold">1,284</span>
+                            </div>
+                            <div class="absolute left-1/2 -top-2 -translate-x-1/2">
+                                <span class="material-symbols-outlined text-secondary scale-75">arrow_drop_down</span>
+                            </div>
+                        </div>
+                        <div class="relative px-8">
+                            <div
+                                class="w-full bg-primary-container/20 h-12 rounded-lg flex items-center px-4 justify-between border-l-4 border-primary">
+                                <span class="font-label-sm">Verified</span>
+                                <span class="font-bold">942</span>
+                            </div>
+                            <div class="absolute left-1/2 -top-2 -translate-x-1/2">
+                                <span class="material-symbols-outlined text-tertiary scale-75">arrow_drop_down</span>
+                            </div>
+                        </div>
+                        <div class="relative px-12">
+                            <div
+                                class="w-full bg-primary-container h-12 rounded-lg flex items-center px-4 justify-between border-l-4 border-on-primary-container">
+                                <span class="font-label-sm">Paid</span>
+                                <span class="font-bold">312</span>
+                            </div>
+                            <div class="absolute left-1/2 -top-2 -translate-x-1/2">
+                                <span class="material-symbols-outlined text-primary scale-75">arrow_drop_down</span>
+                            </div>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-outline-variant/20">
+                            <div class="flex justify-between items-center text-label-sm">
+                                <span class="text-secondary">Visitor to Paid Conversion</span>
+                                <span class="font-bold text-primary">1.27%</span>
+                            </div>
+                            <div class="w-full bg-surface-container-low h-1 rounded-full mt-2 overflow-hidden">
+                                <div class="bg-primary h-full" style="width: 1.27%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer -->
+        <footer class="bg-surface border-t border-outline-variant/20 py-stack-lg mt-stack-xl">
+            <div class="max-w-container-max mx-auto px-gutter flex justify-between items-center">
+                <p class="font-label-sm text-label-sm text-secondary">© 2024 WAARO Affiliate. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a class="text-secondary hover:text-primary transition-colors font-label-sm" href="#">Privacy
+                        Policy</a>
+                    <a class="text-secondary hover:text-primary transition-colors font-label-sm" href="#">Terms of
+                        Service</a>
+                    <a class="text-secondary hover:text-primary transition-colors font-label-sm" href="#">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script>
+        // Micro-interaction for Copy Referral Link
+        document.querySelector('button:has(.material-symbols-outlined:contains("content_copy"))')?.addEventListener('click', function () {
+            const btn = this;
+            const originalText = btn.innerHTML;
+
+            navigator.clipboard.writeText('WAARO-CRP4729').then(() => {
+                btn.innerHTML = `<span class="material-symbols-outlined">check_circle</span> Copied!`;
+                btn.classList.add('bg-green-100', 'text-green-800');
+
+                setTimeout(() => {
+                    btn.innerHTML = originalText;
+                    btn.classList.remove('bg-green-100', 'text-green-800');
+                }, 2000);
+            });
+        });
+
+        // Simple text helper for material icons since :contains isn't standard CSS
+        document.querySelectorAll('.material-symbols-outlined').forEach(icon => {
+            if (icon.textContent === 'content_copy') {
+                icon.closest('button').addEventListener('click', function () {
+                    // Logic handled above but can be expanded
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
